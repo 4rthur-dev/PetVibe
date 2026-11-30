@@ -1,77 +1,391 @@
 @import url('https://googleapis.com');
 
 *, ::after, ::before {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
 }
 
 /* Ativa a rolagem suave em toda a página */
 html {
-  scroll-behavior: smooth;
+    scroll-behavior: smooth;
 }
 
 body {
-  overflow-y: auto;
-  min-height: 100vh;
+    overflow-y: auto;
+    min-height: 100vh;
 }
 
 /*============================= MENU =============================*/
-.navbar { 
-  display: flex; 
-  justify-content: center; 
-  align-items: center; 
-  padding: 10px 50px; 
-  background-color: #ECE1CA; 
-  border-bottom: 2px solid #ECE1CA; 
-  min-height: 90px;
-  position: sticky;
+.navbar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px 50px;
+    background-color: #ECE1CA;
+    border-bottom: 2px solid #ECE1CA;
+    min-height: 90px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
 }
 
-.logo { 
-  width: 80px; 
-  height: 80px;
-  position: absolute;
-  left: 50px;
-  top: 50%;
-  transform: translateY(-50%);
+.logo {
+    width: 80px;
+    height: 80px;
+    position: absolute;
+    left: 50px;
+    top: 50%;
+    transform: translateY(-50%);
 }
 
 /* ====================== MAIN ======================*/
-
 main {
-  width: 100%;
-  max-width: 600px;
-  margin: 80px auto 0 auto;
-  text-align: left; /* Mantém todo o conteúdo interno alinhado à esquerda */
+    width: 100%;
+    max-width: 600px;
+    margin: 60px auto 0 auto;
+    padding: 0 20px; /* Garante margem nas laterais em telas menores */
+    text-align: left;
 }
 
 .progresso {
-  width: 100%;
-  max-width: 600px;
+    width: 100%;
 }
 
 .text-passos {
-  color: #666666;
-  font-size: 14px;
-  margin-bottom: 6px;
+    color: #666666;
+    font-size: 14px;
+    margin-bottom: 6px;
 }
 
 .barra-progresso {
-  display: flex;
-  gap: 10px;
-  width: 100%;
+    display: flex;
+    gap: 10px;
+    width: 100%;
 }
 
 .step {
-  flex: 1; /* Faz todas as barras terem o mesmo tamanho */
-  height: 5px; /* Espessura da barra */
-  background-color: #964614; 
-  border-radius: 999px; 
-  transition: background-color 0.3s ease;
+    flex: 1;
+    height: 5px;
+    background-color: #964614;
+    border-radius: 999px;
+    transition: background-color 0.3s ease;
 }
 
 .step.active {
+    background-color: #964614;
+}
+
+.seta-voltar {
+    text-decoration: none;
+    color: #666666;
+}
+
+.title {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin-top: 8px;
+    margin-bottom: 20px;
+}
+
+.titulo-principal {
+    margin: 0;
+}
+
+.title a {
+    color: #525050a1;
+    
+}
+
+/* ====================== 1.DADOS PET ====================== */
+.dados-pet {
+    margin-top: 20px;
+}
+
+.dados-pet h2, .foto-pet h2, .mais-detalhes h2 {
+    font-size: 18px;
+    margin-bottom: 8px;
+}
+
+.bg-bege {
+    background-color: #ECE1CA;
+    border-radius: 14px;
+    margin-bottom: 20px;
+    padding: 20px 30px;
+    width: 100%; /* Alterado de 560px para 100% */
+}
+
+.campo, .campo-nasc, .campo-raca {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.campo label, .campo-raca label, .campo-nasc label,
+.campo-especie p, .campo-sexo p, .campo-porte p {
+    color: black;
+    font-weight: 500;
+    margin-bottom: 5px;
+}
+
+.campo input, .campo-nasc input {
+    width: 100%;
+    border-radius: 9px;
+    border: 1px solid black;
+    padding: 10px;
+    margin-bottom: 14px;
+    background-color: white;
+}
+
+.campo-raca select {
+    width: 100%;
+    border-radius: 9px;
+    border: 1px solid black;
+    padding: 10px;
+    margin-bottom: 2px;
+    background-color: white;
+}
+
+.campo-raca p {
+    color: #525050ab;
+    font-size: 14px;
+    margin-bottom: 4px;
+}
+
+/* ====================== CAMPOS (type = radio) ======================*/
+.opcoes {
+    display: flex;
+    flex-wrap: wrap; /* Permite que os botões quebrem linha no celular */
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+.card-radio {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex: 1 1 auto; /* Faz os botões se adaptarem ao espaço disponível */
+    min-width: 100px;
+    height: 40px;
+    padding: 0 16px;
+    background-color: #ffffff;
+    border-radius: 10px;
+    color: #1f1f1f;
+    font-size: 16px;
+    cursor: pointer;
+    user-select: none;
+    transition: all 0.3s ease;
+    border: 2px solid transparent;
+}
+
+.card-radio input[type="radio"] {
+    position: absolute;
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+.card-radio:hover {
+    background-color: #9b4f1fd3;
+    color: white;
+}
+
+.card-radio:active,
+.card-radio:has(input[type='radio']:checked) {
+    background-color: #964614;
+    color: white;
+    font-weight: 500;
+    border: 2px solid #964614;
+}
+
+/* ====================== 2.FOTO PET ======================*/
+.card-foto {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.foto {
+    color: #666666;
+    background-color: white;
+    border-radius: 50%;
+    width: 110px;
+    height: 110px;
+    flex-shrink: 0; /* Impede que o círculo amasse em telas pequenas */
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.btn-add-foto {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 8px;
+}
+
+.btn-add-foto button {
+    border-radius: 99px;
+    border: none;
+    width: 100%;
+    max-width: 220px;
+    padding: 10px 20px;
+    text-align: center;
+    font-weight: 600;
+    background-color: #964614;
+    color: white;
+    cursor: pointer;
+}
+
+.btn-add-foto p {
+    color: #525050ab;
+    font-size: 14px;
+}
+
+/* ====================== BOTÃO FINALIZAR ======================*/
+
+.btn-finalizar {
+  text-decoration: none;
+  margin-top: 10px;
   background-color: #964614;
+  color: white;
+  border: none;
+  width: 100%; 
+  padding: 14px;
+  border-radius: 9px;
+  font-size: 16px;
+  font-weight: 600;
+  text-align: center;
+  cursor: pointer;
+}
+
+/* ====================== FOOTER ====================== */
+footer {
+    background-color: #ECE1CA;
+    padding: 60px 8% 30px 8%;
+    margin-top: 120px;
+}
+
+.footer-1 {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap: 16px;
+    padding-bottom: 40px;
+    border-bottom: 1px solid #d5c7ab;
+}
+
+.btn-agendar-servico {
+    color: white;
+    background-color: #964614;
+    font-size: 16px;
+    font-weight: bold;
+    padding: 14px 28px;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+}
+
+.footer-1 a {
+    color: white;
+    text-decoration: none;
+}
+
+.footer-2 {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 30px;
+    padding: 40px 0;
+}
+
+.footer2-a img {
+    width: 70px;
+    margin-bottom: 10px;
+}
+
+.lista a {
+    text-decoration: none;
+    color: #5F5A52;
+}
+
+.footer-2 ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-top: 10px;
+    color: #5F5A52;
+    cursor: pointer;
+}
+
+.footer-bottom {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    padding-top: 20px;
+    border-top: 1px solid #d5c7ab;
+    font-size: 14px;
+    color: #5F5A52;
+}
+
+.footer-legal-links a {
+    color: #5F5A52;
+    text-decoration: none;
+}
+
+/* ====================== RESPONSIVIDADE (MOBILE) ====================== */
+@media (max-width: 650px) {
+  .navbar {
+      padding: 10px 20px;
+      min-height: 75px;
+  }
+
+  .logo {
+      width: 55px;
+      height: 55px;
+      left: 20px;
+  }
+
+  main {
+      margin-top: 30px;
+  }
+
+  .bg-bege {
+      padding: 18px 20px;
+  }
+
+  /* Empilha a foto e o botão no celular */
+  .card-foto {
+      flex-direction: column;
+      text-align: center;
+      gap: 16px;
+  }
+
+  .btn-add-foto {
+      align-items: center;
+      width: 100%;
+  }
+
+  /* Empilha as colunas do rodapé no celular */
+  .footer-2 {
+      flex-direction: column;
+      gap: 24px;
+  }
+
+  .footer-bottom {
+      flex-direction: column;
+      text-align: center;
+  }
 }

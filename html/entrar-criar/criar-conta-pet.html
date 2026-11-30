@@ -23,9 +23,11 @@
             </div>
         </div>
 
+        <a class="seta-voltar" href="criar-conta.html">← Voltar</a>
+
         <div class="title">
             <h1 class="titulo-principal">Criar conta para seu pet</h1>
-            <a href="">Pular por enquanto</a>
+            <a href="../home/home.html">Pular por enquanto</a>
         </div>
 
         <section class="dados-pet">
@@ -40,11 +42,16 @@
                     <p>Espécie *</p>
 
                     <div class="opcoes">
-                        <input type="radio" id="cao" name="especie" required>
-                        <label for="cao" class="botao-opcao">Cão</label>
+                        <label class="card-radio">
+                            <input type="radio" id="cao" name="especie" required>
+                            <span>Cão</span>
+                        </label>
 
-                        <input type="radio" id="gato" name="especie" required>
-                        <label for="gato" class="botao-opcao">Gato</label>
+                        <label class="card-radio">
+                            <input type="radio" id="gato" name="especie" required>
+                            <span>Gato</span>
+                        </label>
+
                     </div>
                 </div>
 
@@ -61,11 +68,16 @@
                     <p>Sexo *</p>
 
                     <div class="opcoes">
-                        <input type="radio" id="macho" name="sexo" required>
-                        <label for="macho" class="botao-opcao">Macho</label>
+                        <label class="card-radio">
+                            <input type="radio" id="macho" name="sexo" required>
+                            <span>Macho</span>
+                        </label>
 
-                        <input type="radio" id="femea" name="sexo" required>
-                        <label for="femea" class="botao-opcao">Fêmea</label>
+                        <label class="card-radio">
+                            <input type="radio" id="femea" name="sexo" required>
+                            <span>Fêmea</span>
+                        </label>
+
                     </div>
                 </div>
 
@@ -73,14 +85,23 @@
                     <p>Porte *</p>
 
                     <div class="opcoes">
-                        <input type="radio" id="pequeno" name="porte" required>
-                        <label for="pequeno" class="botao-opcao">Pequeno</label>
+                        <label class="card-radio">
+                            <input type="radio" id="pequeno" name="porte" required>
+                            <span>Pequeno</span>
+                        </label>
+                        
 
-                        <input type="radio" id="medio" name="porte" required>
-                        <label for="medio" class="botao-opcao">Médio</label>
+                        <label class="card-radio">
+                            <input type="radio" id="medio" name="porte" required>
+                            <span>Médio</span>
+                        </label>
 
-                        <input type="radio" name="porte" id="grande">
-                        <label for="grande" class="botao-opcao">Grande</label>
+
+                        <label class="card-radio">
+                            <input type="radio" name="porte" id="grande">
+                            <span>Grande</span>
+                        </label>
+
                     </div>
                 </div>
             </form>
@@ -88,15 +109,19 @@
 
         <section class="foto-pet">
             <h2>2. Foto do pet (opcional)</h2>
-            
-            <div class="foto">
-                <span>foto</span>
-            </div>
+            <form class="bg-bege">
+                <div class="card-foto">
+                    <div class="foto">
+                        <span>foto</span>
+                    </div>
 
-            <div>
-                <button>Adicionar foto</button>
-                <p>JPG ou PNG, até 5 MB</p>
-            </div>
+                    <div class="btn-add-foto">
+                        <button>Adicionar foto</button>
+                        <p>JPG ou PNG, até 5 MB</p>
+                    </div>
+                </div>
+                
+            </form>
         </section>
 
         <section class="mais-detalhes">
@@ -109,12 +134,15 @@
 
                 <div class="campo">
                     <label for="peso">Peso</label>
-                    <input type="text" name="nasc" id="nascimento" required>
+                    <input type="number" name="nasc" id="nascimento" required>
                 </div>
             </form>
         </section>
 
-        <button class="btn-finalizar">Finalizar cadastro</button>
+        <form action="../home/home.html">
+            <button type="submit" class="btn-finalizar">Finalizar cadastro</button>
+        </form>
+
     </main>
 
     <footer>
@@ -122,7 +150,9 @@
         <section class="footer-1">
             <h2>Pronto para deixar o seu pet ainda mais feliz?</h2>
             <p>Reserve o horário agora e receba a confirmação na hora.</p>
-            <button><a href="../home/agendar-servico.html">+ Agendar serviço</a></button>
+            <form action="../home/agendar-servico.html">
+                <button class="btn-agendar-servico">+ Agendar serviço</button>
+            </form>
         </section>
 
         <!-- Segunda seção: Links, logo e contato -->
@@ -144,10 +174,10 @@
 
             <article class="conta-footer">
                 <h3>Minha conta</h3>
-                <ul>
-                    <li onclick="window.location.href='../meu-perfil.html'">Meu perfil</li>
-                    <li onclick="window.location.href='../meus-pets.html'">Meus pets</li>
-                    <li onclick="window.location.href='../historico.html'">Histórico</li>
+                <ul class="lista">
+                    <li><a href="../meu-perfil.html">Meu perfil</a></li>
+                    <li><a href="../meus-pets.html"></a>Meus pets</li>
+                    <li><a href="../historico.html"></a>Histórico</li>
                 </ul>
             </article>
 
