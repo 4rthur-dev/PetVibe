@@ -19,16 +19,14 @@ body {
 
 /*============================= MENU =============================*/
 .navbar {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    padding: 10px 50px;
-    background-color: #ECE1CA;
-    border-bottom: 2px solid #ECE1CA;
+    display: flex; 
+    justify-content: center; 
+    align-items: center; 
+    padding: 10px 50px; 
+    background-color: #ECE1CA; 
+    border-bottom: 2px solid #ECE1CA; 
     min-height: 90px;
     position: sticky;
-    top: 0;
-    z-index: 100;
 }
 
 .logo {

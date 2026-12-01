@@ -309,7 +309,8 @@ footer {
   border-bottom: 1px solid #d5c7ab;
 }
 
-.footer-1 button {
+.btn-agendar-servico {
+  color: white;
   background-color: #964614;
   font-size: 16px;
   font-weight: bold;
@@ -317,7 +318,6 @@ footer {
   border: none;
   border-radius: 12px;
   cursor: pointer;
-
 }
 
 .footer-1 a {

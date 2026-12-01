@@ -21,20 +21,14 @@ body {
 
 /*============================= MENU =============================*/
 .navbar { 
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  padding: 10px 50px;
-  background-color: #ECE1CA;
-  border-bottom: 2px solid #ECE1CA;
-  min-height: 90px;
-  
-  position: fixed;
-  top: 0;
-  left: 0;
-  width: 100%;
-  box-sizing: border-box; /* Evita que o padding de 50px crie barra de rolagem horizontal */
-  z-index: 1000;
+    display: flex; 
+    justify-content: center; 
+    align-items: center; 
+    padding: 10px 50px; 
+    background-color: #ECE1CA; 
+    border-bottom: 2px solid #ECE1CA; 
+    min-height: 90px;
+    position: sticky;
 }
 
 .logo { 

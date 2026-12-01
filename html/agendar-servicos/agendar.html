@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="../../assets/favicon/favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="../../style/agendar-servicos/agendar.css">
+    <title>PetVibe - Agendar serviços</title>
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <img class="logo" src="../../assets/img/logo-petvibe.png" alt="Logo do Site" title="Logo PetVibe">
+            <ul class="nav-links">
+                <li><a href="../home/home.html" class="home">Início</a></li>
+                <li><a href="../home/agendar-servico.html" class="servicos">Serviços</a></li>
+                <li><a href="../agendamentos.html" class="agendamentos">Meus agendametos</a></li>
+                <li><a href="../meus-pets.html" class="pets">Meus Pets</a></li>
+                <li><a href="../historico.html" class="historico">Histórico</a></li>
+                <li><a href="../meu-perfil.html" class="perfil">Meu Perfil</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="titulo-servico">
+            <a href="../home/agendar-servico.html">← Voltar</a>
+            <h1 class="titulo-agendamento">Agendar serviço</h1>
+
+            <div class="card-servico">
+                <h2>Banho</h2>
+                <p>1h · a partir de R$ 50,00</p>
+                <a href="../home/agendar-servico.html   ">Alterar</a>
+            </div>
+        </section>
+
+        <section class="para-quem-servico">
+            <h2>1. Para quem é o serviço ?</h2>
+            <div class="card-adicionar-pet">
+                <button>+</button>
+                <p>Adicionar</p>
+            </div>
+        </section>
+
+        <section class="data">
+            <h2>2. Escolha a data</h2>
+
+            <div class="calendario">
+                <div class="calendario-titulo">
+                    <h2 class="titulo-mes">Dezembro</h2>
+                </div>
+
+                <div class="calendario-semana">
+                    <span>D</span>
+                    <span>S</span>
+                    <span>T</span>
+                    <span>Q</span>
+                    <span>Q</span>
+                    <span>S</span>
+                    <span>S</span>
+                </div>
+
+                <div class="calendario-dias">
+                    <div class="vazio"></div>
+                    <div class="vazio"></div>
+
+                    <div class="day selected">1</div>
+                    <div class="day">2</div>
+                    <div class="day">3</div>
+                    <div class="day">4</div>
+                    <div class="day">5</div>
+                    <div class="day">6</div>
+                    <div class="day">7</div>
+                    <div class="day">8</div>
+                    <div class="day">9</div>
+                    <div class="day">10</div>
+                    <div class="day">11</div>
+                    <div class="day">12</div>
+                    <div class="day">13</div>
+                    <div class="day">14</div>
+                    <div class="day">15</div>
+                    <div class="day">16</div>
+                    <div class="day">17</div>
+                    <div class="day">18</div>
+                    <div class="day">19</div>
+                    <div class="day">20</div>
+                    <div class="day">21</div>
+                    <div class="day">22</div>
+                    <div class="day">23</div>
+                    <div class="day">24</div>
+                    <div class="day">25</div>
+                    <div class="day">26</div>
+                    <div class="day">27</div>
+                    <div class="day">28</div>
+                    <div class="day">29</div>
+                    <div class="day">30</div>
+                </div>
+
+
+            </div>
+        </section>
+
+        <section class="horario">
+            <h2>Escolha o horário</h2>
+
+            <div class="escolher-horario">
+                <label class="opcao-horario">
+                    <input type="radio" name="horario" value="09:00">
+                    <span>09h</span>
+                </label>
+
+                <label class="opcao-horario">
+                    <input type="radio" name="horario" value="10:00">
+                    <span>10h</span>
+                </label>
+
+                <label class="opcao-horario">
+                    <input type="radio" name="horario" value="11:00">
+                    <span>11h</span>
+                </label>
+
+                <label class="opcao-horario">
+                    <input type="radio" name="horario" value="13:30">
+                    <span>13h30</span>
+                </label>
+
+                <label class="opcao-horario">
+                    <input type="radio" name="horario" value="14:00">
+                    <span>14h</span>
+                </label>
+
+                <label class="opcao-horario">
+                    <input type="radio" name="horario" value="15:00">
+                    <span>15h</span>
+                </label>            
+
+                <label class="opcao-horario">
+                    <input type="radio" name="horario" value="10:00">
+                    <span>16h30</span>
+                </label>            
+
+                <label class="opcao-horario">
+                    <input type="radio" name="horario" value="17:00">
+                    <span>17h</span>
+                </label>
+
+            </div>
+        </section>
+
+        <section class="agendar-servico">
+            <div class="card-agendar">
+                <h2>Qua, 16 de Dez · 11h</h2>
+                <p>Banho · Thor · R$ 50,00</p>
+                
+                <form action="">
+                    <button class="btn-agendar-servico">Agendar</button>
+                </form>
+            </div>
+        </section>
+
+    </main>
+</body>
+</html>
