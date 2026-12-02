@@ -176,7 +176,8 @@ body {
 }
 
 .btn-pricipal:hover {
-  background-color: #78380E;  
+  background-color: #78380E;
+  color: rgba(255, 255, 255, 0.582);
 }
 
 .meus-pets-inicio {
